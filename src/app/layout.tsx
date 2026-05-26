@@ -20,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="zh-CN" className="h-full">
-      <body className="mx-auto min-h-dvh max-w-md bg-gradient-to-b from-indigo-700 via-purple-700 to-rose-600 antialiased">
+      <body className="mx-auto min-h-dvh max-w-md bg-gradient-to-b from-indigo-700 via-purple-700 to-rose-600 antialiased flex justify-center items-center">
         {children}
       </body>
     </html>
